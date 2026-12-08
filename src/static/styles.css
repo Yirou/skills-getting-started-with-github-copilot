@@ -60,9 +60,10 @@ section h3 {
 .activity-card {
   margin-bottom: 15px;
   padding: 15px;
-  border: 1px solid #ddd;
-  border-radius: 5px;
-  background-color: #f9f9f9;
+  border: 1px solid #e0e4f2;
+  border-radius: 8px;
+  background-color: #fff;
+  box-shadow: 0 2px 6px rgba(26, 35, 126, 0.06);
 }
 
 .activity-card h4 {
@@ -72,6 +73,55 @@ section h3 {
 
 .activity-card p {
   margin-bottom: 8px;
+}
+
+.participants-section {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-radius: 6px;
+  background-color: #f2f4fc;
+}
+
+.participants-section h5 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  color: #1a237e;
+  font-size: 0.9rem;
+}
+
+.participant-count {
+  display: inline-flex;
+  min-width: 24px;
+  height: 24px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 7px;
+  border-radius: 12px;
+  background-color: #dfe4fb;
+  color: #1a237e;
+  font-size: 0.8rem;
+}
+
+.participants-list {
+  margin-left: 20px;
+  color: #454b63;
+  overflow-wrap: anywhere;
+}
+
+.participants-list li {
+  padding: 2px 0;
+}
+
+.participants-list li::marker {
+  color: #3949ab;
+}
+
+.participants-empty {
+  color: #666d83;
+  font-size: 0.9rem;
+  font-style: italic;
 }
 
 .form-group {
